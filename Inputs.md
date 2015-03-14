@@ -13,7 +13,7 @@ This means that all inputs of the simulation are contained within 4 objects that
 
 Below is the syntax for the definition of these objects.
 
-## mesh: material definition and discretisation=
+## mesh: material definition and discretisation
 
 The `mesh` argument is created by instantiating a new object of the `hamopy.classes.Mesh` class.
 
@@ -79,7 +79,7 @@ It is possible to define non-uniform initial conditions, by adding an `'x'` key 
 
 In this example, the initial conditions will be a linear interpolation of the values given at the coordinates 0, 0.05, and 0.10 m.
 
-## time: temporal discretisation=
+## time: temporal discretisation
 
 The object storing information on the discretisation in time is an occurence of the `Time` class. Its instantiation resembles that of the `Boundary` object:
 
